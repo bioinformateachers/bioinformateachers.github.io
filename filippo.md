@@ -86,7 +86,8 @@ Current projects include: deep neural network models for image, sound, text and 
 
 Very smart people who I had the honor of mentoring:
 
-- Amal Ferchichi (2026)
+- Somia Missoum (2026 - ongoing)
+- Amal Ferchichi (2026 - ongoing)
 - Alice Branchi (2026)
 - [Xenia Sarropoulou](https://imbbc.hcmr.gr/user/p-sarropoulou/) (2026 - ongoing)
 - [Amin Barahooei](https://www.researchgate.net/profile/Amin-Barahooei) (2026 - ongoing)
@@ -125,6 +126,7 @@ Very smart people who I had the honor of mentoring:
 
 #### Projects
 
+- 2026-2030: **HARVEST**: Harnessing AI for Responsive, Valuable, and Efficient Sustainable Technologies - [COST Action CA25121](https://www.cost.eu/actions/CA25121/)
 - 2026: **Metagenomics of Spongia officinalis from the Eastern Mediterranean sea**: joint project with the Hellenic Centre for Marine Research (HCMR), Heraklion (Greece) - [STM (Short-term Mobility 2026)](https://www.cnr.it/sites/default/files/public/upload/2026/04/24/Provvedimento_graduatoria_DISBA_STM%202026_signed_prot_n_192498_del_24_04_2026.pdf) (**metagenomics**, **core microbiome**, **marine species**; **Principal Investigator**)
 - 2025-2026: **PROB-AI**: Identifying novel probiotics from sequence data by means of artificial intelligence algorithms - [CNR-DISBA 2024 call for projects](https://www.urp.cnr.it/node/14158) (**probiotics**, **machine learning**, **bacterial genomic sequences**; **Principal Investigator**)
 - 2023-2026: **Polyploidbreeding 4.0**: Expanding the toolbox for cereal breeding: high-throughput genomics, 2D-3D phenomics and artificial intelligence for breeding with increasing genome complexity, from barley to durum and bread wheat - [PRIN 2022](https://prin.mur.gov.it/Iniziative/Detail?key=FiJNdaCuA71Xq3jYMAuZeQ%3D%3D). (**plant breeding: genomics, phenomics, neural networks, machine learning**; **Scientific coordinator**; G.A.: 2022BACN8A; [website](https://polyploidbreeding.ibba.cnr.it/))
