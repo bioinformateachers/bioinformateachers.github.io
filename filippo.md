@@ -87,7 +87,7 @@ Current projects include: deep neural network models for image, sound, text and 
 Very smart people who I had the honor of mentoring:
 
 - Somia Missoum (2026 - ongoing)
-- Amal Ferchichi (2026 - ongoing)
+- [Amal Ferchichi](https://www.linkedin.com/in/amal-ferchichi-28b5b4200/) (2026 - ongoing)
 - Alice Branchi (2026)
 - [Xenia Sarropoulou](https://imbbc.hcmr.gr/user/p-sarropoulou/) (2026 - ongoing)
 - [Amin Barahooei](https://www.researchgate.net/profile/Amin-Barahooei) (2026 - ongoing)
